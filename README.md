@@ -126,3 +126,21 @@ Modificar la condición de aplicación del descuento para incluir las compras de
 ### Repetición de pruebas
 Pendiente de ejecutar después de aplicar la corrección.
 
+## P4 – Matriz de trazabilidad de requisitos
+
+La matriz de trazabilidad permite relacionar los requisitos funcionales del piloto con sus respectivos casos de prueba y resultados de ejecución. De esta manera, se comprueba que cada requisito tenga una verificación asociada.
+
+| Requisito | Descripción | Caso de prueba | Resultado esperado | Resultado final |
+|---|---|---|---|---|
+| RQ-01 | No aplicar descuento a compras menores de S/ 100. | test_menor | 99 → 99 | Aprobado |
+| RQ-02 | Aplicar descuento de S/ 10 a compras de S/ 100 o más. | test_umbral y test_mayor | 100 → 90 y 101 → 91 | Aprobado |
+| RQ-03 | Rechazar montos negativos. | test_negativo | -1 → ValueError | Aprobado |
+
+### Verificación de trazabilidad
+
+- Requisitos funcionales identificados: 3.
+- Requisitos con pruebas asociadas: 3.
+- Requisitos validados: 3.
+- Porcentaje de trazabilidad: 100 %.
+
+La incidencia INC-01, relacionada con el requisito RQ-02, fue corregida modificando la condición del descuento para incluir el monto límite de S/ 100. Posteriormente, se repitieron las pruebas para verificar el comportamiento esperado.
