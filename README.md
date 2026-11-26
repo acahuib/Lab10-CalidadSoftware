@@ -76,3 +76,23 @@ Se empleará un proceso individual e incremental debido al alcance reducido del 
 | RQ-02 | Aplicación del descuento | Un monto de S/ 100 debe devolver S/ 90 y S/ 101 debe devolver S/ 91. |
 | RQ-03 | Rechazo de monto negativo | Un monto de -1 debe generar una excepción ValueError. |
 
+
+## P2 – Tablero Kanban del piloto
+
+| ID | Actividad | Estado | Criterio de cierre |
+|---|---|---|---|
+| T01 | Crear repositorio y preparar documentación inicial | Terminado | Repositorio creado y README inicial registrado |
+| T02 | Definir proceso de calidad y requisitos | Terminado | Ficha P1 y requisitos documentados |
+| T03 | Implementar la versión inicial del programa | Pendiente | Código inicial creado |
+| T04 | Diseñar y ejecutar pruebas automatizadas | Pendiente | Casos de prueba ejecutados y resultados registrados |
+| T05 | Realizar análisis estático con Ruff | Pendiente | Análisis ejecutado y hallazgos registrados |
+| T06 | Identificar y documentar defectos | Pendiente | Defectos registrados y clasificados |
+| T07 | Corregir los defectos identificados | Pendiente | Código corregido y cambios registrados |
+| T08 | Ejecutar pruebas de regresión | Pendiente | Pruebas repetidas sobre la versión corregida |
+| T09 | Calcular indicadores de calidad | Pendiente | Indicadores calculados con resultados reales |
+| T10 | Realizar revisión final y decisión de liberación | Pendiente | Decisión documentada y evidencias completas |
+
+### Estados del tablero
+- Pendiente: actividad todavía no iniciada.
+- En proceso: actividad que se está ejecutando actualmente.
+- Terminado: actividad completada y con evidencia verificable.
