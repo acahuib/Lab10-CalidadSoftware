@@ -96,3 +96,33 @@ Se empleará un proceso individual e incremental debido al alcance reducido del 
 - Pendiente: actividad todavía no iniciada.
 - En proceso: actividad que se está ejecutando actualmente.
 - Terminado: actividad completada y con evidencia verificable.
+
+
+## P3 – Registro de incidencia
+
+### INC-01 – Error en el límite de aplicación del descuento
+
+| Campo | Descripción |
+|---|---|
+| ID | INC-01 |
+| Requisito asociado | RQ-02 |
+| Prueba asociada | test_umbral |
+| Versión | Inicial |
+| Entrada | S/ 100 |
+| Resultado esperado | S/ 90 |
+| Resultado observado | S/ 100 |
+| Severidad | Alta |
+| Estado | Abierta |
+| Causa identificada | La condición utiliza monto > 100 en lugar de incluir el límite de S/ 100. |
+
+### Pasos para reproducir
+1. Ejecutar la función total(100).
+2. Comprobar el resultado devuelto.
+3. Comparar el resultado observado con el esperado.
+
+### Cambio correctivo propuesto
+Modificar la condición de aplicación del descuento para incluir las compras de S/ 100 o más, utilizando `monto >= 100`.
+
+### Repetición de pruebas
+Pendiente de ejecutar después de aplicar la corrección.
+
