@@ -163,3 +163,42 @@ La comparación evidencia una mejora entre la versión inicial y la versión cor
 Asimismo, la incidencia de severidad alta identificada durante la ejecución inicial fue corregida y verificada. El análisis estático mantuvo cero hallazgos en ambas versiones.
 
 Los resultados permiten comprobar el cumplimiento de las metas técnicas establecidas para el piloto, siempre que las evidencias correspondan a la misma versión final evaluada.
+
+## P6 – Acta de revisión y mejora
+
+### Datos de la revisión
+
+| Campo | Descripción |
+|---|---|
+| Proyecto | Lab10 – Calidad de Software |
+| Versión revisada | Versión corregida |
+| Responsable | Anthony Ronaldo Cahui Benegas |
+| Tipo de revisión | Revisión de preparación para la liberación |
+
+### Evaluación de criterios
+
+| Criterio | Estado | Evidencia |
+|---|---|---|
+| Proceso definido | Cumple | Ficha P1 y tablero Kanban P2 |
+| Aplicación demostrada | Cumple | Incidencia INC-01, corrección y segunda ejecución |
+| Evidencia coherente | Cumple | Matriz P4 y tablero de indicadores P5 |
+| Preparación organizacional | Parcial | Se requiere demostrar el uso sostenido del proceso en otros proyectos, formación y revisión independiente |
+
+### Hallazgos identificados
+
+Durante la revisión se identificó que la versión inicial presentaba un defecto en la aplicación del descuento para compras de S/ 100. Este problema fue registrado como INC-01 y corregido mediante la modificación de la condición correspondiente.
+
+También se identificó que, aunque el piloto cuenta con evidencias técnicas de verificación y seguimiento, todavía se requieren evidencias organizacionales adicionales para demostrar la adopción sostenida del proceso.
+
+### Acción de mejora
+
+| Acción | Responsable | Plazo |
+|---|---|---|
+| Aplicar el proceso definido en nuevos proyectos y conservar sus evidencias. | Responsable del proceso | Próximo ciclo de trabajo |
+| Realizar revisiones independientes y fortalecer la formación sobre calidad de software. | Equipo del proyecto | Próxima revisión |
+
+### Decisión de liberación
+
+La liberación del piloto quedará condicionada a la verificación de las cuatro metas establecidas: 100 % de pruebas aprobadas, 100 % de trazabilidad validada, cero defectos altos abiertos y cero hallazgos de Ruff. Las evidencias deben corresponder a la misma versión final evaluada.
+
+La preparación organizacional se considera parcial, debido a que el ejercicio corresponde a un piloto individual y no demuestra todavía la institucionalización del proceso en otros proyectos.
