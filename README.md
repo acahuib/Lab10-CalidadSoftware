@@ -144,3 +144,22 @@ La matriz de trazabilidad permite relacionar los requisitos funcionales del pilo
 - Porcentaje de trazabilidad: 100 %.
 
 La incidencia INC-01, relacionada con el requisito RQ-02, fue corregida modificando la condición del descuento para incluir el monto límite de S/ 100. Posteriormente, se repitieron las pruebas para verificar el comportamiento esperado.
+
+## P5 – Tablero de indicadores de calidad
+
+Se establecieron indicadores para medir el estado del software antes y después de aplicar la corrección. Estos permiten evaluar el cumplimiento de los requisitos, la trazabilidad, los defectos pendientes y los resultados del análisis estático.
+
+| Indicador | Línea base | Valor final | Meta | Evidencia |
+|---|---:|---:|---:|---|
+| Pruebas aprobadas | 3/4 = 75 % | 4/4 = 100 % | 100 % | Ejecuciones de unittest |
+| Trazabilidad validada | 2/3 = 66,7 % | 3/3 = 100 % | 100 % | Matriz P4 |
+| Defectos altos abiertos | 1 | 0 | 0 | Incidencia INC-01 |
+| Hallazgos de Ruff | 0 | 0 | 0 | Ejecuciones de Ruff |
+
+### Evaluación de los indicadores
+
+La comparación evidencia una mejora entre la versión inicial y la versión corregida. El porcentaje de pruebas aprobadas pasó de 75 % a 100 %, mientras que la trazabilidad de requisitos aumentó de 66,7 % a 100 %.
+
+Asimismo, la incidencia de severidad alta identificada durante la ejecución inicial fue corregida y verificada. El análisis estático mantuvo cero hallazgos en ambas versiones.
+
+Los resultados permiten comprobar el cumplimiento de las metas técnicas establecidas para el piloto, siempre que las evidencias correspondan a la misma versión final evaluada.
