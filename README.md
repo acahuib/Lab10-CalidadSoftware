@@ -202,3 +202,16 @@ También se identificó que, aunque el piloto cuenta con evidencias técnicas de
 La liberación del piloto quedará condicionada a la verificación de las cuatro metas establecidas: 100 % de pruebas aprobadas, 100 % de trazabilidad validada, cero defectos altos abiertos y cero hallazgos de Ruff. Las evidencias deben corresponder a la misma versión final evaluada.
 
 La preparación organizacional se considera parcial, debido a que el ejercicio corresponde a un piloto individual y no demuestra todavía la institucionalización del proceso en otros proyectos.
+
+## Registro de evidencias de la versión final
+
+| Evidencia | Identificador o enlace |
+|---|---|
+| Repositorio del proyecto | https://github.com/acahuib/Lab10-CalidadSoftware |
+| Commit de la versión evaluada | `7af61d3` |
+| Ejecución de GitHub Actions | https://github.com/acahuib/Lab10-CalidadSoftware/actions/runs/45846087938 |
+| Flujo ejecutado | Calidad |
+| Rama evaluada | main |
+| Estado de GitHub Actions | Exitoso |
+
+Las evidencias permiten identificar la versión del proyecto evaluada y consultar la ejecución del flujo automatizado de calidad.
