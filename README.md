@@ -26,5 +26,53 @@ Una tienda aplica un descuento de S/ 10 a las compras de S/ 100 o más. La funci
 - Registro de defectos y cambios correctivos.
 - Evaluación de indicadores y decisión de liberación.
 
-## Evidencias
-Las evidencias de las actividades y ejecuciones realizadas durante el laboratorio se incorporarán progresivamente.
+
+## P1 – Ficha del proceso de calidad
+
+### Identificación
+- Versión del proceso: 1.0
+- Objetivo: verificar la calidad funcional del piloto mediante un proceso controlado de requisitos, pruebas, análisis y corrección.
+- Alcance: función de cálculo de descuentos de una tienda.
+- Responsable: estudiante encargado del desarrollo y verificación.
+
+### Diagnóstico inicial
+- Brecha 1: defecto en la condición límite de aplicación del descuento.
+- Brecha 2: falta de un proceso documentado para gestionar requisitos, cambios, defectos y evidencias.
+
+### Entradas
+- Caso de estudio y reglas de negocio.
+- Código fuente inicial.
+- Requisitos funcionales.
+- Casos de prueba.
+- Herramientas de control y análisis.
+
+### Secuencia de actividades
+
+| Actividad | Responsable | Salida |
+|---|---|---|
+| Definir requisitos y criterios de aceptación | Estudiante | Requisitos documentados |
+| Crear línea base del código inicial | Estudiante | Versión inicial identificada |
+| Ejecutar pruebas y análisis estático | Estudiante | Resultados de controles |
+| Registrar los defectos encontrados | Estudiante | Incidencias documentadas |
+| Aplicar correcciones | Estudiante | Código corregido |
+| Repetir las pruebas y controles | Estudiante | Resultados de segunda ejecución |
+| Evaluar indicadores y liberación | Estudiante | Acta de revisión y decisión |
+
+### Criterios de aceptación
+- Los cuatro casos de prueba deben aprobar.
+- Los tres requisitos deben contar con trazabilidad y evidencia.
+- No deben existir defectos de severidad alta abiertos.
+- Ruff debe finalizar sin hallazgos.
+- Las evidencias deben corresponder a la versión evaluada.
+
+### Adaptación del proceso
+Se empleará un proceso individual e incremental debido al alcance reducido del piloto y al tiempo disponible en el laboratorio. Se utilizará GitHub para repositorio y evidencias, una tabla Kanban en el README para gestionar las tareas, unittest para las pruebas automatizadas y Ruff para el análisis estático. Esta adaptación conserva las actividades esenciales de control, verificación, trazabilidad y revisión.
+
+## Requisitos funcionales
+
+| ID | Requisito | Criterio de aceptación |
+|---|---|---|
+| RQ-01 | Sin descuento | Un monto de S/ 99 debe devolver S/ 99. |
+| RQ-02 | Aplicación del descuento | Un monto de S/ 100 debe devolver S/ 90 y S/ 101 debe devolver S/ 91. |
+| RQ-03 | Rechazo de monto negativo | Un monto de -1 debe generar una excepción ValueError. |
+
